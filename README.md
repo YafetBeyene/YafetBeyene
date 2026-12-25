@@ -1,6 +1,6 @@
 <h1 align="center">Hi, I'm Yafet 👋</h1>
 <p align="center">
-  <b>I build data and AI tools for markets, energy and real estate.</b><br>
+  <b>Markets × AI × software: I like building things where they meet.</b><br>
   Computing (AI) @ Queen's University · Economics minor · Toronto
 </p>
 
@@ -15,7 +15,6 @@
   <img src="https://img.shields.io/badge/QHacks_2025-Winner-FFB000?style=flat-square" alt="QHacks 2025 Winner">
   <img src="https://img.shields.io/badge/Mayor's_Innovation_Challenge-Winner-2E7D32?style=flat-square" alt="Mayor's Innovation Challenge Winner">
   <img src="https://img.shields.io/badge/ALL_IN-Invited_Pitcher-7B2CBF?style=flat-square" alt="ALL IN Invited Pitcher">
-  <img src="https://img.shields.io/badge/Royal_Canadian_Navy-Reserve_3_yrs-1B2A41?style=flat-square" alt="Royal Canadian Navy Reserve">
 </p>
 
 ---
@@ -69,6 +68,6 @@
 
 ### 📫 Reach me
 
-Open to **Summer 2027** internships in data/ML engineering, quant and AI infrastructure.
-Best way to reach me: [LinkedIn](https://www.linkedin.com/in/yafet-beyene-6a160331a/) or yafet.beyene@queensu.ca.
+Happy to talk markets, AI or anything you're building.
+Find me on [LinkedIn](https://www.linkedin.com/in/yafet-beyene-6a160331a/) or at yafet.beyene@queensu.ca.
 
