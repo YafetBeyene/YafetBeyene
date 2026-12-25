@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Yafet 👋</h1>
 <p align="center">
   <b>Markets × AI × software: I like building things where they meet.</b><br>
-  Computing (AI) @ Queen's University · Economics minor · Toronto
+  Computer and Cognitive Science @ Queen's University · Economics minor · Toronto
 </p>
 
 <p align="center">
